@@ -1,0 +1,647 @@
+[
+    {
+        "country": "Germany",
+        "city": "Berlin",
+        "feelslike": 28,
+        "humidity": "65%",
+        "wind": 12,
+        "precipitation": 10,
+        "dailyForecast": [
+            {
+                "day": "Tuesday",
+                "icon": "icon-rain.webp",
+                "average": 20,
+                "nightTemp": 14,
+                "dayTemp": 20,
+                "hours": [
+                    { "time": "3", "icon": "icon-rain.webp", "temp": 3 },
+                    { "time": "4", "icon": "icon-rain.webp", "temp": 4 },
+                    { "time": "5", "icon": "icon-rain.webp", "temp": 5 },
+                    { "time": "6", "icon": "icon-drizzle.webp", "temp": 6 },
+                    { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 7 },
+                    { "time": "8", "icon": "icon-snow.webp", "temp": 8 },
+                    { "time": "9", "icon": "icon-snow.webp", "temp": 9 },
+                    { "time": "10", "icon": "icon-snow.webp", "temp": 17 }
+                ]
+            },
+            {
+                "day": "Wednesday",
+                "icon": "icon-drizzle.webp",
+                "average": 10,
+                "nightTemp": 5,
+                "dayTemp": 11,
+                "hours": [
+                    { "time": "03", "icon": "icon-rain.webp", "temp": 18 },
+                    { "time": "04", "icon": "icon-rain.webp", "temp": 17 },
+                    { "time": "05", "icon": "icon-rain.webp", "temp": 17 },
+                    { "time": "06", "icon": "icon-drizzle.webp", "temp": 18 },
+                    { "time": "07", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                    { "time": "08", "icon": "icon-snow.webp", "temp": 21 },
+                    { "time": "09", "icon": "icon-sunny.webp", "temp": 23 },
+                    { "time": "10", "icon": "icon-sunny.webp", "temp": 25 }
+                ]
+            },
+            {
+                "day": "Thursday",
+                "icon": "icon-sunny.webp",
+                "average": 20,
+                "nightTemp": 14,
+                "dayTemp": 26,
+                "hours": [
+                    { "time": "3", "icon": "icon-rain.webp", "temp": 18 },
+                    { "time": "4", "icon": "icon-rain.webp", "temp": 17 },
+                    { "time": "5", "icon": "icon-rain.webp", "temp": 17 },
+                    { "time": "6", "icon": "icon-drizzle.webp", "temp": 18 },
+                    { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                    { "time": "8", "icon": "icon-snow.webp", "temp": 21 },
+                    { "time": "9", "icon": "icon-sunny.webp", "temp": 23 },
+                    { "time": "10", "icon": "icon-sunny.webp", "temp": 25 }
+                ]
+            },
+            {
+                "day": "Friday",
+                "icon": "icon-partly-cloudy.webp",
+                "average": 20,
+                "nightTemp": 18,
+                "dayTemp": 24,
+                "hours": [
+                    { "time": "3", "icon": "icon-rain.webp", "temp": 18 },
+                    { "time": "4", "icon": "icon-drizzle.webp", "temp": 17 },
+                    { "time": "5", "icon": "icon-rain.webp", "temp": 12 },
+                    { "time": "6", "icon": "icon-drizzle.webp", "temp": 18 },
+                    { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                    { "time": "8", "icon": "icon-snow.webp", "temp": 21 },
+                    { "time": "9", "icon": "icon-sunny.webp", "temp": 23 },
+                    { "time": "10", "icon": "icon-storm.webp", "temp": 12 }
+                ]
+            },
+            {
+            "day": "Saturday",
+            "icon": "icon-storm.webp",
+            "average": 15,
+            "nightTemp": 25,
+            "dayTemp": 22,
+            "hours": [
+                { "time": "3", "icon": "icon-sunny.webp", "temp": 18 },
+                { "time": "4", "icon": "icon-rain.webp", "temp": 17 },
+                { "time": "5", "icon": "icon-snow.webp", "temp": 7 },
+                { "time": "6", "icon": "icon-drizzle.webp", "temp": 18 },
+                { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                { "time": "8", "icon": "icon-snow.webp", "temp": 21 },
+                { "time": "9", "icon": "icon-rain.webp", "temp": 23 },
+                { "time": "10", "icon": "icon-sunny.webp", "temp": 25 }
+            ]
+            },
+            {
+            "day": "Sunday",
+            "icon": "icon-snow.webp",
+            "average": 20,
+            "nightTemp": 16,
+            "dayTemp": 25,
+            "hours": [
+                { "time": "3", "icon": "icon-rain.webp", "temp": 18 },
+                { "time": "4", "icon": "icon-rain.webp", "temp": 17 },
+                { "time": "5", "icon": "icon-rain.webp", "temp": 17 },
+                { "time": "6", "icon": "icon-drizzle.webp", "temp": 18 },
+                { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                { "time": "8", "icon": "icon-snow.webp", "temp": 21 },
+                { "time": "9", "icon": "icon-sunny.webp", "temp": 23 },
+                { "time": "10", "icon": "icon-snow.webp", "temp": 25 }
+            ]
+            },
+            {
+                "day": "Monday",
+                "icon": "icon-fog.webp",
+                "average": 20,
+                "nightTemp": 18,
+                "dayTemp": 27,
+                "hours": [
+                    { "time": "3", "icon": "icon-rain.webp", "temp": 18 },
+                    { "time": "4", "icon": "icon-storm.webp", "temp": 17 },
+                    { "time": "5", "icon": "icon-rain.webp", "temp": 17 },
+                    { "time": "6", "icon": "icon-drizzle.webp", "temp": 18 },
+                    { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                    { "time": "8", "icon": "icon-snow.webp", "temp": 21 },
+                    { "time": "9", "icon": "icon-rain.webp", "temp": 23 },
+                    { "time": "10", "icon": "icon-sunny.webp", "temp": 25 }
+                ]
+            }
+        ]
+    },
+    {
+        "country": "France",
+        "city": "Paris",
+        "feelslike": 12,
+        "humidity": "65%",
+        "wind": 16,
+        "precipitation": 8,
+        "dailyForecast": [
+            {
+                "day": "Tuesday",
+                "icon": "icon-rain.webp",
+                "average": 20,
+                "nightTemp": 14,
+                "dayTemp": 20,
+                "hours": [
+                    { "time": "3", "icon": "icon-rain.webp", "temp": 3 },
+                    { "time": "4", "icon": "icon-rain.webp", "temp": 4 },
+                    { "time": "5", "icon": "icon-rain.webp", "temp": 5 },
+                    { "time": "6", "icon": "icon-drizzle.webp", "temp": 6 },
+                    { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 7 },
+                    { "time": "8", "icon": "icon-snow.webp", "temp": 8 },
+                    { "time": "9", "icon": "icon-snow.webp", "temp": 9 },
+                    { "time": "10", "icon": "icon-snow.webp", "temp": 17 }
+                ]
+            },
+            {
+                "day": "Wednesday",
+                "icon": "icon-drizzle.webp",
+                "average": 10,
+                "nightTemp": 5,
+                "dayTemp": 11,
+                "hours": [
+                    { "time": "03", "icon": "icon-rain.webp", "temp": 18 },
+                    { "time": "04", "icon": "icon-rain.webp", "temp": 17 },
+                    { "time": "05", "icon": "icon-rain.webp", "temp": 17 },
+                    { "time": "06", "icon": "icon-drizzle.webp", "temp": 18 },
+                    { "time": "07", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                    { "time": "08", "icon": "icon-snow.webp", "temp": 21 },
+                    { "time": "09", "icon": "icon-sunny.webp", "temp": 23 },
+                    { "time": "10", "icon": "icon-sunny.webp", "temp": 25 }
+                ]
+            },
+            {
+                "day": "Thursday",
+                "icon": "icon-sunny.webp",
+                "average": 20,
+                "nightTemp": 14,
+                "dayTemp": 26,
+                "hours": [
+                    { "time": "3", "icon": "icon-rain.webp", "temp": 18 },
+                    { "time": "4", "icon": "icon-rain.webp", "temp": 17 },
+                    { "time": "5", "icon": "icon-rain.webp", "temp": 17 },
+                    { "time": "6", "icon": "icon-drizzle.webp", "temp": 18 },
+                    { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                    { "time": "8", "icon": "icon-snow.webp", "temp": 21 },
+                    { "time": "9", "icon": "icon-sunny.webp", "temp": 23 },
+                    { "time": "10", "icon": "icon-sunny.webp", "temp": 25 }
+                ]
+            },
+            {
+                "day": "Friday",
+                "icon": "icon-partly-cloudy.webp",
+                "average": 20,
+                "nightTemp": 18,
+                "dayTemp": 24,
+                "hours": [
+                    { "time": "3", "icon": "icon-rain.webp", "temp": 18 },
+                    { "time": "4", "icon": "icon-drizzle.webp", "temp": 17 },
+                    { "time": "5", "icon": "icon-rain.webp", "temp": 12 },
+                    { "time": "6", "icon": "icon-drizzle.webp", "temp": 18 },
+                    { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                    { "time": "8", "icon": "icon-snow.webp", "temp": 21 },
+                    { "time": "9", "icon": "icon-sunny.webp", "temp": 23 },
+                    { "time": "10", "icon": "icon-storm.webp", "temp": 12 }
+                ]
+            },
+            {
+            "day": "Saturday",
+            "icon": "icon-storm.webp",
+            "average": 15,
+            "nightTemp": 25,
+            "dayTemp": 22,
+            "hours": [
+                { "time": "3", "icon": "icon-sunny.webp", "temp": 18 },
+                { "time": "4", "icon": "icon-rain.webp", "temp": 17 },
+                { "time": "5", "icon": "icon-snow.webp", "temp": 7 },
+                { "time": "6", "icon": "icon-drizzle.webp", "temp": 18 },
+                { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                { "time": "8", "icon": "icon-snow.webp", "temp": 21 },
+                { "time": "9", "icon": "icon-rain.webp", "temp": 23 },
+                { "time": "10", "icon": "icon-sunny.webp", "temp": 25 }
+            ]
+            },
+            {
+            "day": "Sunday",
+            "icon": "icon-snow.webp",
+            "average": 20,
+            "nightTemp": 16,
+            "dayTemp": 25,
+            "hours": [
+                { "time": "3", "icon": "icon-rain.webp", "temp": 18 },
+                { "time": "4", "icon": "icon-rain.webp", "temp": 17 },
+                { "time": "5", "icon": "icon-rain.webp", "temp": 17 },
+                { "time": "6", "icon": "icon-drizzle.webp", "temp": 18 },
+                { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                { "time": "8", "icon": "icon-snow.webp", "temp": 21 },
+                { "time": "9", "icon": "icon-sunny.webp", "temp": 23 },
+                { "time": "10", "icon": "icon-snow.webp", "temp": 25 }
+            ]
+            },
+            {
+                "day": "Monday",
+                "icon": "icon-fog.webp",
+                "average": 20,
+                "nightTemp": 18,
+                "dayTemp": 27,
+                "hours": [
+                    { "time": "3", "icon": "icon-rain.webp", "temp": 18 },
+                    { "time": "4", "icon": "icon-storm.webp", "temp": 17 },
+                    { "time": "5", "icon": "icon-rain.webp", "temp": 17 },
+                    { "time": "6", "icon": "icon-drizzle.webp", "temp": 18 },
+                    { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                    { "time": "8", "icon": "icon-snow.webp", "temp": 21 },
+                    { "time": "9", "icon": "icon-rain.webp", "temp": 23 },
+                    { "time": "10", "icon": "icon-sunny.webp", "temp": 25 }
+                ]
+            }
+        ]
+    },
+    {
+        "country": "Turkey",
+        "city": "Istanbul",
+        "feelslike": 24,
+        "humidity": "65%",
+        "wind": 16,
+        "precipitation": 2,
+        "dailyForecast": [
+            {
+                "day": "Tuesday",
+                "icon": "icon-rain.webp",
+                "average": 20,
+                "nightTemp": 14,
+                "dayTemp": 20,
+                "hours": [
+                    { "time": "3", "icon": "icon-rain.webp", "temp": 3 },
+                    { "time": "4", "icon": "icon-rain.webp", "temp": 4 },
+                    { "time": "5", "icon": "icon-rain.webp", "temp": 5 },
+                    { "time": "6", "icon": "icon-drizzle.webp", "temp": 6 },
+                    { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 7 },
+                    { "time": "8", "icon": "icon-snow.webp", "temp": 8 },
+                    { "time": "9", "icon": "icon-snow.webp", "temp": 9 },
+                    { "time": "10", "icon": "icon-snow.webp", "temp": 17 }
+                ]
+            },
+            {
+                "day": "Wednesday",
+                "icon": "icon-drizzle.webp",
+                "average": 10,
+                "nightTemp": 5,
+                "dayTemp": 11,
+                "hours": [
+                    { "time": "03", "icon": "icon-rain.webp", "temp": 18 },
+                    { "time": "04", "icon": "icon-rain.webp", "temp": 17 },
+                    { "time": "05", "icon": "icon-rain.webp", "temp": 17 },
+                    { "time": "06", "icon": "icon-drizzle.webp", "temp": 18 },
+                    { "time": "07", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                    { "time": "08", "icon": "icon-snow.webp", "temp": 21 },
+                    { "time": "09", "icon": "icon-sunny.webp", "temp": 23 },
+                    { "time": "10", "icon": "icon-sunny.webp", "temp": 25 }
+                ]
+            },
+            {
+                "day": "Thursday",
+                "icon": "icon-sunny.webp",
+                "average": 20,
+                "nightTemp": 14,
+                "dayTemp": 26,
+                "hours": [
+                    { "time": "3", "icon": "icon-rain.webp", "temp": 18 },
+                    { "time": "4", "icon": "icon-rain.webp", "temp": 17 },
+                    { "time": "5", "icon": "icon-rain.webp", "temp": 17 },
+                    { "time": "6", "icon": "icon-drizzle.webp", "temp": 18 },
+                    { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                    { "time": "8", "icon": "icon-snow.webp", "temp": 21 },
+                    { "time": "9", "icon": "icon-sunny.webp", "temp": 23 },
+                    { "time": "10", "icon": "icon-sunny.webp", "temp": 25 }
+                ]
+            },
+            {
+                "day": "Friday",
+                "icon": "icon-partly-cloudy.webp",
+                "average": 20,
+                "nightTemp": 18,
+                "dayTemp": 24,
+                "hours": [
+                    { "time": "3", "icon": "icon-rain.webp", "temp": 18 },
+                    { "time": "4", "icon": "icon-drizzle.webp", "temp": 17 },
+                    { "time": "5", "icon": "icon-rain.webp", "temp": 12 },
+                    { "time": "6", "icon": "icon-drizzle.webp", "temp": 18 },
+                    { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                    { "time": "8", "icon": "icon-snow.webp", "temp": 21 },
+                    { "time": "9", "icon": "icon-sunny.webp", "temp": 23 },
+                    { "time": "10", "icon": "icon-storm.webp", "temp": 12 }
+                ]
+            },
+            {
+            "day": "Saturday",
+            "icon": "icon-storm.webp",
+            "average": 15,
+            "nightTemp": 25,
+            "dayTemp": 22,
+            "hours": [
+                { "time": "3", "icon": "icon-sunny.webp", "temp": 18 },
+                { "time": "4", "icon": "icon-rain.webp", "temp": 17 },
+                { "time": "5", "icon": "icon-snow.webp", "temp": 7 },
+                { "time": "6", "icon": "icon-drizzle.webp", "temp": 18 },
+                { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                { "time": "8", "icon": "icon-snow.webp", "temp": 21 },
+                { "time": "9", "icon": "icon-rain.webp", "temp": 23 },
+                { "time": "10", "icon": "icon-sunny.webp", "temp": 25 }
+            ]
+            },
+            {
+            "day": "Sunday",
+            "icon": "icon-snow.webp",
+            "average": 20,
+            "nightTemp": 16,
+            "dayTemp": 25,
+            "hours": [
+                { "time": "3", "icon": "icon-rain.webp", "temp": 18 },
+                { "time": "4", "icon": "icon-rain.webp", "temp": 17 },
+                { "time": "5", "icon": "icon-rain.webp", "temp": 17 },
+                { "time": "6", "icon": "icon-drizzle.webp", "temp": 18 },
+                { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                { "time": "8", "icon": "icon-snow.webp", "temp": 21 },
+                { "time": "9", "icon": "icon-sunny.webp", "temp": 23 },
+                { "time": "10", "icon": "icon-snow.webp", "temp": 25 }
+            ]
+            },
+            {
+                "day": "Monday",
+                "icon": "icon-fog.webp",
+                "average": 20,
+                "nightTemp": 18,
+                "dayTemp": 27,
+                "hours": [
+                    { "time": "3", "icon": "icon-rain.webp", "temp": 18 },
+                    { "time": "4", "icon": "icon-storm.webp", "temp": 17 },
+                    { "time": "5", "icon": "icon-rain.webp", "temp": 17 },
+                    { "time": "6", "icon": "icon-drizzle.webp", "temp": 18 },
+                    { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                    { "time": "8", "icon": "icon-snow.webp", "temp": 21 },
+                    { "time": "9", "icon": "icon-rain.webp", "temp": 23 },
+                    { "time": "10", "icon": "icon-sunny.webp", "temp": 25 }
+                ]
+            }
+        ]
+    },
+    {
+        "country": "Spanin",
+        "city": "Madrid",
+        "feelslike": 28,
+        "humidity": "65%",
+        "wind": 12,
+        "precipitation": 10,
+        "dailyForecast": [
+            {
+                "day": "Tuesday",
+                "icon": "icon-rain.webp",
+                "average": 20,
+                "nightTemp": 14,
+                "dayTemp": 20,
+                "hours": [
+                    { "time": "3", "icon": "icon-rain.webp", "temp": 3 },
+                    { "time": "4", "icon": "icon-rain.webp", "temp": 4 },
+                    { "time": "5", "icon": "icon-rain.webp", "temp": 5 },
+                    { "time": "6", "icon": "icon-drizzle.webp", "temp": 6 },
+                    { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 7 },
+                    { "time": "8", "icon": "icon-snow.webp", "temp": 8 },
+                    { "time": "9", "icon": "icon-snow.webp", "temp": 9 },
+                    { "time": "10", "icon": "icon-snow.webp", "temp": 17 }
+                ]
+            },
+            {
+                "day": "Wednesday",
+                "icon": "icon-drizzle.webp",
+                "average": 10,
+                "nightTemp": 5,
+                "dayTemp": 11,
+                "hours": [
+                    { "time": "03", "icon": "icon-rain.webp", "temp": 18 },
+                    { "time": "04", "icon": "icon-rain.webp", "temp": 17 },
+                    { "time": "05", "icon": "icon-rain.webp", "temp": 17 },
+                    { "time": "06", "icon": "icon-drizzle.webp", "temp": 18 },
+                    { "time": "07", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                    { "time": "08", "icon": "icon-snow.webp", "temp": 21 },
+                    { "time": "09", "icon": "icon-sunny.webp", "temp": 23 },
+                    { "time": "10", "icon": "icon-sunny.webp", "temp": 25 }
+                ]
+            },
+            {
+                "day": "Thursday",
+                "icon": "icon-sunny.webp",
+                "average": 20,
+                "nightTemp": 14,
+                "dayTemp": 26,
+                "hours": [
+                    { "time": "3", "icon": "icon-rain.webp", "temp": 18 },
+                    { "time": "4", "icon": "icon-rain.webp", "temp": 17 },
+                    { "time": "5", "icon": "icon-rain.webp", "temp": 17 },
+                    { "time": "6", "icon": "icon-drizzle.webp", "temp": 18 },
+                    { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                    { "time": "8", "icon": "icon-snow.webp", "temp": 21 },
+                    { "time": "9", "icon": "icon-sunny.webp", "temp": 23 },
+                    { "time": "10", "icon": "icon-sunny.webp", "temp": 25 }
+                ]
+            },
+            {
+                "day": "Friday",
+                "icon": "icon-partly-cloudy.webp",
+                "average": 20,
+                "nightTemp": 18,
+                "dayTemp": 24,
+                "hours": [
+                    { "time": "3", "icon": "icon-rain.webp", "temp": 18 },
+                    { "time": "4", "icon": "icon-drizzle.webp", "temp": 17 },
+                    { "time": "5", "icon": "icon-rain.webp", "temp": 12 },
+                    { "time": "6", "icon": "icon-drizzle.webp", "temp": 18 },
+                    { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                    { "time": "8", "icon": "icon-snow.webp", "temp": 21 },
+                    { "time": "9", "icon": "icon-sunny.webp", "temp": 23 },
+                    { "time": "10", "icon": "icon-storm.webp", "temp": 12 }
+                ]
+            },
+            {
+            "day": "Saturday",
+            "icon": "icon-storm.webp",
+            "average": 15,
+            "nightTemp": 25,
+            "dayTemp": 22,
+            "hours": [
+                { "time": "3", "icon": "icon-sunny.webp", "temp": 18 },
+                { "time": "4", "icon": "icon-rain.webp", "temp": 17 },
+                { "time": "5", "icon": "icon-snow.webp", "temp": 7 },
+                { "time": "6", "icon": "icon-drizzle.webp", "temp": 18 },
+                { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                { "time": "8", "icon": "icon-snow.webp", "temp": 21 },
+                { "time": "9", "icon": "icon-rain.webp", "temp": 23 },
+                { "time": "10", "icon": "icon-sunny.webp", "temp": 25 }
+            ]
+            },
+            {
+            "day": "Sunday",
+            "icon": "icon-snow.webp",
+            "average": 20,
+            "nightTemp": 16,
+            "dayTemp": 25,
+            "hours": [
+                { "time": "3", "icon": "icon-rain.webp", "temp": 18 },
+                { "time": "4", "icon": "icon-rain.webp", "temp": 17 },
+                { "time": "5", "icon": "icon-rain.webp", "temp": 17 },
+                { "time": "6", "icon": "icon-drizzle.webp", "temp": 18 },
+                { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                { "time": "8", "icon": "icon-snow.webp", "temp": 21 },
+                { "time": "9", "icon": "icon-sunny.webp", "temp": 23 },
+                { "time": "10", "icon": "icon-snow.webp", "temp": 25 }
+            ]
+            },
+            {
+                "day": "Monday",
+                "icon": "icon-fog.webp",
+                "average": 20,
+                "nightTemp": 18,
+                "dayTemp": 27,
+                "hours": [
+                    { "time": "3", "icon": "icon-rain.webp", "temp": 18 },
+                    { "time": "4", "icon": "icon-storm.webp", "temp": 17 },
+                    { "time": "5", "icon": "icon-rain.webp", "temp": 17 },
+                    { "time": "6", "icon": "icon-drizzle.webp", "temp": 18 },
+                    { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                    { "time": "8", "icon": "icon-snow.webp", "temp": 21 },
+                    { "time": "9", "icon": "icon-rain.webp", "temp": 23 },
+                    { "time": "10", "icon": "icon-sunny.webp", "temp": 25 }
+                ]
+            }
+        ]
+    },
+    {
+        "country": "United Kingdom",
+        "city": "London",
+        "feelslike": 28,
+        "humidity": "65%",
+        "wind": 12,
+        "precipitation": 10,
+        "dailyForecast": [
+            {
+                "day": "Tuesday",
+                "icon": "icon-rain.webp",
+                "average": 20,
+                "nightTemp": 14,
+                "dayTemp": 20,
+                "hours": [
+                    { "time": "3", "icon": "icon-rain.webp", "temp": 3 },
+                    { "time": "4", "icon": "icon-rain.webp", "temp": 4 },
+                    { "time": "5", "icon": "icon-rain.webp", "temp": 5 },
+                    { "time": "6", "icon": "icon-drizzle.webp", "temp": 6 },
+                    { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 7 },
+                    { "time": "8", "icon": "icon-snow.webp", "temp": 8 },
+                    { "time": "9", "icon": "icon-snow.webp", "temp": 9 },
+                    { "time": "10", "icon": "icon-snow.webp", "temp": 17 }
+                ]
+            },
+            {
+                "day": "Wednesday",
+                "icon": "icon-drizzle.webp",
+                "average": 10,
+                "nightTemp": 5,
+                "dayTemp": 11,
+                "hours": [
+                    { "time": "03", "icon": "icon-rain.webp", "temp": 18 },
+                    { "time": "04", "icon": "icon-rain.webp", "temp": 17 },
+                    { "time": "05", "icon": "icon-rain.webp", "temp": 17 },
+                    { "time": "06", "icon": "icon-drizzle.webp", "temp": 18 },
+                    { "time": "07", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                    { "time": "08", "icon": "icon-snow.webp", "temp": 21 },
+                    { "time": "09", "icon": "icon-sunny.webp", "temp": 23 },
+                    { "time": "10", "icon": "icon-sunny.webp", "temp": 25 }
+                ]
+            },
+            {
+                "day": "Thursday",
+                "icon": "icon-sunny.webp",
+                "average": 20,
+                "nightTemp": 14,
+                "dayTemp": 26,
+                "hours": [
+                    { "time": "3", "icon": "icon-rain.webp", "temp": 18 },
+                    { "time": "4", "icon": "icon-rain.webp", "temp": 17 },
+                    { "time": "5", "icon": "icon-rain.webp", "temp": 17 },
+                    { "time": "6", "icon": "icon-drizzle.webp", "temp": 18 },
+                    { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                    { "time": "8", "icon": "icon-snow.webp", "temp": 21 },
+                    { "time": "9", "icon": "icon-sunny.webp", "temp": 23 },
+                    { "time": "10", "icon": "icon-sunny.webp", "temp": 25 }
+                ]
+            },
+            {
+                "day": "Friday",
+                "icon": "icon-partly-cloudy.webp",
+                "average": 20,
+                "nightTemp": 18,
+                "dayTemp": 24,
+                "hours": [
+                    { "time": "3", "icon": "icon-rain.webp", "temp": 18 },
+                    { "time": "4", "icon": "icon-drizzle.webp", "temp": 17 },
+                    { "time": "5", "icon": "icon-rain.webp", "temp": 12 },
+                    { "time": "6", "icon": "icon-drizzle.webp", "temp": 18 },
+                    { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                    { "time": "8", "icon": "icon-snow.webp", "temp": 21 },
+                    { "time": "9", "icon": "icon-sunny.webp", "temp": 23 },
+                    { "time": "10", "icon": "icon-storm.webp", "temp": 12 }
+                ]
+            },
+            {
+            "day": "Saturday",
+            "icon": "icon-storm.webp",
+            "average": 15,
+            "nightTemp": 25,
+            "dayTemp": 22,
+            "hours": [
+                { "time": "3", "icon": "icon-sunny.webp", "temp": 18 },
+                { "time": "4", "icon": "icon-rain.webp", "temp": 17 },
+                { "time": "5", "icon": "icon-snow.webp", "temp": 7 },
+                { "time": "6", "icon": "icon-drizzle.webp", "temp": 18 },
+                { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                { "time": "8", "icon": "icon-snow.webp", "temp": 21 },
+                { "time": "9", "icon": "icon-rain.webp", "temp": 23 },
+                { "time": "10", "icon": "icon-sunny.webp", "temp": 25 }
+            ]
+            },
+            {
+            "day": "Sunday",
+            "icon": "icon-snow.webp",
+            "average": 20,
+            "nightTemp": 16,
+            "dayTemp": 25,
+            "hours": [
+                { "time": "3", "icon": "icon-rain.webp", "temp": 18 },
+                { "time": "4", "icon": "icon-rain.webp", "temp": 17 },
+                { "time": "5", "icon": "icon-rain.webp", "temp": 17 },
+                { "time": "6", "icon": "icon-drizzle.webp", "temp": 18 },
+                { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                { "time": "8", "icon": "icon-snow.webp", "temp": 21 },
+                { "time": "9", "icon": "icon-sunny.webp", "temp": 23 },
+                { "time": "10", "icon": "icon-snow.webp", "temp": 25 }
+            ]
+            },
+            {
+                "day": "Monday",
+                "icon": "icon-fog.webp",
+                "average": 20,
+                "nightTemp": 18,
+                "dayTemp": 27,
+                "hours": [
+                    { "time": "3", "icon": "icon-rain.webp", "temp": 18 },
+                    { "time": "4", "icon": "icon-storm.webp", "temp": 17 },
+                    { "time": "5", "icon": "icon-rain.webp", "temp": 17 },
+                    { "time": "6", "icon": "icon-drizzle.webp", "temp": 18 },
+                    { "time": "7", "icon": "icon-partly-cloudy.webp", "temp": 19 },
+                    { "time": "8", "icon": "icon-snow.webp", "temp": 21 },
+                    { "time": "9", "icon": "icon-rain.webp", "temp": 23 },
+                    { "time": "10", "icon": "icon-sunny.webp", "temp": 25 }
+                ]
+            }
+        ]
+    }
+]
